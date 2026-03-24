@@ -1,0 +1,22 @@
+.body {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.header, .footer {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+}
+
+.button {
+    background-color: #444444;
+    color: #FFFFFF;
+}
+
+.a {
+    color: #FFFFFF;
+}
+
+.a:hover {
+    color: #CCCCCC;
+}
